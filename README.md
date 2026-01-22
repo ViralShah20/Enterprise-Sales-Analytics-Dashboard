@@ -3,26 +3,26 @@ This project demonstrates an end-to-end Power BI solution for analyzing enterpri
 
 🔍 Key Highlights
 
-1.Cleaned and transformed raw sales data using Power Query
-2.Built an optimized data model with relationships
-3.Created DAX measures for KPIs such as Total Sales, Orders, and Trends
-4.Designed an interactive and user-friendly dashboard with slicers and visuals
-5.Focused on business-oriented insights rather than just visuals
+1)Cleaned and transformed raw sales data using Power Query
+2)Built an optimized data model with relationships
+3)Created DAX measures for KPIs such as Total Sales, Orders, and Trends
+4)Designed an interactive and user-friendly dashboard with slicers and visuals
+5)Focused on business-oriented insights rather than just visuals
 
 📈 Insights Delivered
 
-1.Overall sales and order performance
-2.Monthly and yearly sales trends
-3.Category-wise and region-wise analysis
-4.Identification of top-performing products and segments
-5.Support for data-driven decision-making
+1)Overall sales and order performance
+2)Monthly and yearly sales trends
+3)Category-wise and region-wise analysis
+4)Identification of top-performing products and segments
+5)Support for data-driven decision-making
 
 🛠 Tools & Technologies
 
-1.Power BI Desktop
-2.Power Query (ETL)
-3.DAX (Measures & Calculations)
-4.CSV Data Sources
+1)Power BI Desktop
+2)Power Query (ETL)
+3)DAX (Measures & Calculations)
+4)CSV Data Sources
 
 🎯 Business Value
 

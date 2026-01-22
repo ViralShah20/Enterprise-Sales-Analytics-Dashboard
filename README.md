@@ -27,3 +27,8 @@ This project demonstrates an end-to-end Power BI solution for analyzing enterpri
 🎯 Business Value
 
 This dashboard enables business users to quickly track performance, uncover growth opportunities, and make informed strategic decisions using interactive and reliable sales analytics.
+
+## DASHBOARD -- (https://github.com/ViralShah20/Enterprise-Sales-Analytics-Dashboard/blob/main/MADHAV%20ECOM.png)
+<img width="890" height="508" alt="MADHAV ECOM" src="https://github.com/user-attachments/assets/a97a40bd-9fb7-4db9-a8af-2e0c2574f23d" />
+
+
